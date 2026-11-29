@@ -1,15 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/inter-2930" group-title="Đang phát" , 29-11-2026 02:45 ⚽ Inter Milan vs Genoa [LIVE] (TIGER)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnpqdzRmenQ0aGhzeHJ6djd6ZHd0NHNuZw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/paris-saint-germain-591" group-title="Đang phát" , 29-11-2026 02:45 ⚽ Paris Saint-Germain vs Lorient [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk3MTU1MzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI5dG1vaWxmYzBsbmIwNjdtZ2JqODhlYQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-madrid-3468" group-title="Đang phát" , 29-11-2026 03:00 ⚽ Real Madrid vs Deportivo Alavés [LIVE] (ASAHI)
-https://cdnhls.xbdbotv.live/live/MTk3MzI2MDU6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmIxdXprYncxcHFrN3R2MXNvbjRnbWJhYQ/index.m3u8
-#EXTINF:-1 , 29-11-2026 09:45 ⚽ Inter Milan vs Genoa (NGƯỜI THỎ)
-#EXTINF:-1 , 29-11-2026 09:45 ⚽ Paris Saint Germain vs Lorient (NGƯỜI NHỆN)
-#EXTINF:-1 , 29-11-2026 10:00 ⚽ Real Madrid vs Deportivo Alavés (NGƯỜI CAT)
-#EXTINF:-1 , 29-11-2026 11:30 ⚽ Philadelphia Union vs New England Revolution (NGƯỜI CÁO)
-#EXTINF:-1 , 29-11-2026 13:30 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI)
 #EXTINF:-1 , 29-11-2026 15:30 ⚽ Los Angeles FC vs St.Louis City (NGƯỜI SÓI)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ong-a-thanh-hoa-11246" group-title="Đang phát" , 29-11-2026 17:00 ⚽ Đông Á Thanh Hoá vs Trường Tươi Đồng Nai [LIVE] (Lẩu Ếch)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NTY6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmtxem9xanZ3aXFvYXZlcjNvbnZoYm84bA/index.m3u8
