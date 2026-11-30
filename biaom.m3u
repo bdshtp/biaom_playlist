@@ -1,11 +1,10 @@
 #EXTM3U
-#EXTINF:-1 , 30-11-2026 15:00 ⚽ Guadalajara vs Pachuca (NGƯỜI SÓI)
-#EXTINF:-1 , 30-11-2026 17:00 ⚽ Cruz Azul vs Club Leon (NGƯỜI SÓI)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/goztepe-3897" group-title="Đang phát" , 30-11-2026 23:00 ⚽ Göztepe vs Trabzonspor [LIVE] (SAPPORO)
 https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm82NzZnODE1a3BwdjVwdHA0MXJ6am1jNA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/goztepe-3897" group-title="Đang phát" , 30-11-2026 23:00 ⚽ Göztepe vs Trabzonspor [LIVE] (HÀU NƯỚNG)
 https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9xYXJ4eDBkZ2V2OXF0aDhhYjVnd2trYg/index.m3u8
-#EXTINF:-1 , 30-11-2026 23:00 ⚽ Thitsar Arman FC vs Yadanarbon FC (NGƯỜI BẠC)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om9lNXYzNXg3aWVqZmsyYm53Mzhqb21yYg/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (Lẩu Ếch)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnpmcnhnejVrZWkwbm5ybGJ0dWFqZ2d2cg/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (TIGER)
@@ -13,6 +12,10 @@ https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnM
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 01-12-2026 01:00 ⚽ Beşiktaş vs Galatasaray [LIVE] (Vịt Nướng)
 https://cdnhls.xbdbotv.live/live/MTk3NDY1Mzk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmoxZ3lvaHB2d3c4MTNobzRibGM1ZmUzbQ/index.m3u8
 #EXTINF:-1 , 01-12-2026 01:00 ⚽ Kudrivka vs Metalist Kharkiv (NGƯỜI BẠC)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVlMXpseHgzdDJpOHJianRjbzNmbDUxMg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJ3eXA2aDZoZ29uMTBoYmxvNXUzMDNmZQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (NEM NƯỚNG )
 https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmQ4ODJ4aG1hb2xxdDdueDBmeGtjajZvaQ/index.m3u8
 #EXTINF:-1 , 01-12-2026 02:45 ⚽ Gol Gohar FC vs Fajr Sepasi (NGƯỜI TRÂU)
