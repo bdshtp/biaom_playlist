@@ -1,35 +1,48 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/goztepe-3897" group-title="Đang phát" , 30-11-2026 23:00 ⚽ Göztepe vs Trabzonspor [LIVE] (SAPPORO)
-https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm82NzZnODE1a3BwdjVwdHA0MXJ6am1jNA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/goztepe-3897" group-title="Đang phát" , 30-11-2026 23:00 ⚽ Göztepe vs Trabzonspor [LIVE] (HÀU NƯỚNG)
-https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9xYXJ4eDBkZ2V2OXF0aDhhYjVnd2trYg/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om9lNXYzNXg3aWVqZmsyYm53Mzhqb21yYg/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnpmcnhnejVrZWkwbm5ybGJ0dWFqZ2d2cg/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="Đang phát" , 01-12-2026 00:30 ⚽ Lecce vs Atalanta [LIVE] (TIGER)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTM6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnM5OG4zcWF0Y3hrdjl2OG40NHJ6aWFoMA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 01-12-2026 01:00 ⚽ Beşiktaş vs Galatasaray [LIVE] (Vịt Nướng)
-https://cdnhls.xbdbotv.live/live/MTk3NDY1Mzk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmoxZ3lvaHB2d3c4MTNobzRibGM1ZmUzbQ/index.m3u8
-#EXTINF:-1 , 01-12-2026 01:00 ⚽ Kudrivka vs Metalist Kharkiv (NGƯỜI BẠC)
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (HÀU NƯỚNG)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVlMXpseHgzdDJpOHJianRjbzNmbDUxMg/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJ3eXA2aDZoZ29uMTBoYmxvNXUzMDNmZQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 01-12-2026 02:45 ⚽ Cagliari vs Milan [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmQ4ODJ4aG1hb2xxdDdueDBmeGtjajZvaQ/index.m3u8
-#EXTINF:-1 , 01-12-2026 02:45 ⚽ Gol Gohar FC vs Fajr Sepasi (NGƯỜI TRÂU)
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/espanyol-528" group-title="Đang phát" , 01-12-2026 03:00 ⚽ Espanyol vs Getafe [LIVE] (ASAHI)
-https://cdnhls.xbdbotv.live/live/MTk3MzI2MDg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om54eDkxY3FuaWxjZ295dW8wam9janZ1Zw/index.m3u8
-#EXTINF:-1 , 01-12-2026 04:00 ⚽ Ural Yekaterinburg vs Shinnik Yaroslavl (NGƯỜI CAT)
-#EXTINF:-1 , 01-12-2026 05:00 ⚽ Gandzasar Kapan vs Alashkert (NGƯỜI TRÂU)
-#EXTINF:-1 , 01-12-2026 05:30 ⚽ Australia U17 vs Senegal U17 (NGƯỜI RÂM)
-#EXTINF:-1 , 01-12-2026 06:00 ⚽ Goztepe vs Trabzonspor (NGƯỜI NẶN)
-#EXTINF:-1 , 01-12-2026 06:00 ⚽ Shakhtar Donestk vs FC Bukovyna Chernivtsi (NGƯỜI THỎ)
-#EXTINF:-1 , 01-12-2026 06:30 ⚽ Fakel Voronezh vs Spartak Moscow (NGƯỜI NHỆN)
-#EXTINF:-1 , 01-12-2026 07:30 ⚽ Lecce vs Atalanta (NGƯỜI CÁO)
-#EXTINF:-1 , 01-12-2026 08:00 ⚽ Besiktas JK vs Galatasaray (NGƯỜI THỎ)
-#EXTINF:-1 , 01-12-2026 09:45 ⚽ Cagliari vs AC Milan (NGƯỜI NHỆN)
-#EXTINF:-1 , 01-12-2026 10:00 ⚽ Espanyol vs Getafe (NGƯỜI CÁO)
-#EXTINF:-1 , 01-12-2026 10:15 ⚽ Benfica vs FC Famalicao (NGƯỜI SÓI)
-#EXTINF:-1 , 01-12-2026 13:30 ⚽ Danubio FC vs CA Juventud (NGƯỜI SÓI)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/vissel-kobe-3867" group-title="Đang phát" , 01-12-2026 17:00 ⚽ Vissel Kobe vs Newcastle Jets [LIVE] (ASAHI)
+https://cdnhls.xbdbotv.live/live/MTk4NjcxMzc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnRhZHA0bzdqMXc0ZmQwemRvd2QyYXF4bg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/pohang-steelers-1506" group-title="Đang phát" , 01-12-2026 17:00 ⚽ Pohang Steelers vs Shanghai Port [LIVE] (SAPPORO)
+https://cdnhls.xbdbotv.live/live/MTk4NjcxMjI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnM1MXdqMjJvZDgzMGg4ZWUwMnkxc3Y1Mg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/johor-darul-tazim-2276" group-title="Đang phát" , 01-12-2026 19:15 ⚽ Johor Darul Ta'zim vs Daejeon Citizen [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk4NjcxMTU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnVnajhtbDZuNjZ4NG5kaGxldXV4b3o5Mg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809" group-title="Đang phát" , 01-12-2026 19:15 ⚽ Buriram United vs Kyoto Sanga [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk4NjcwOTk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnFicm5qNmhicGNlaTczdjg3dm5mNWR0ZA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/beijing-guoan-3370" group-title="Đang phát" , 01-12-2026 19:15 ⚽ Beijing Guoan vs Ratchaburi Mitrphol FC [LIVE] (333)
+https://cdnhls.xbdbotv.live/live/MTk4NjcxMDc6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmE2Zm01OGhqazlscjNtcTc0eTYwYmloeQ/index.m3u8
+#EXTINF:-1 , 01-12-2026 22:30 ⚽ Hue FC vs PVF CAND (NGƯỜI TRÂU)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/vfb-stuttgart-3319" group-title="Đang phát" , 02-12-2026 00:00 ⚽ VfB Stuttgart vs Dynamo Dresden [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk5MDM3MDA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm5pODV2NDkzc25zcXViaDkxOGkwOXFuMg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/holstein-kiel-3611" group-title="Đang phát" , 02-12-2026 00:00 ⚽ Holstein Kiel vs FC Köln [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk5MDM3MDM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmJscjZubjZ4aGdrc2tsYWdzMDN0YzhwcA/index.m3u8
+#EXTINF:-1 , 02-12-2026 00:00 ⚽ Kashiwa Reysol vs Cong An Ha Noi FC (NGƯỜI RÂM)
+#EXTINF:-1 , 02-12-2026 00:00 ⚽ Vissel Kobe vs Newcastle Jets (NGƯỜI THỎ)
+#EXTINF:-1 , 02-12-2026 00:00 ⚽ Pohang Steelers vs Shanghai Port (NGƯỜI BẠC)
+#EXTINF:-1 , 02-12-2026 02:15 ⚽ Johor Darul Ta'zim vs Daejeon Citizen (NGƯỜI NẶN)
+#EXTINF:-1 , 02-12-2026 02:15 ⚽ Buriram United vs Kyoto Sanga (NGƯỜI THỎ)
+#EXTINF:-1 , 02-12-2026 02:15 ⚽ Beijing Guoan vs Ratchaburi FC (NGƯỜI BẠC)
+#EXTINF:-1 , 02-12-2026 02:30 ⚽ Australia U17 vs Senegal U17 (NGƯỜI NHỆN)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-bayern-munchen-503" group-title="Đang phát" , 02-12-2026 02:45 ⚽ Bayern Munich vs Hertha BSC [LIVE] (333)
+https://cdnhls.xbdbotv.live/live/MTk5MDM2OTg6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Oms5anZycGJqNW0weGd3NjA2enY4dDBpYg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-bayern-munchen-503" group-title="Đang phát" , 02-12-2026 02:45 ⚽ Bayern Munich vs Hertha BSC [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk5MDM2OTg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnI2YTRhaXN3MjlyNnJvd2JnNDc5cGtrcA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-bayern-munchen-503" group-title="Đang phát" , 02-12-2026 02:45 ⚽ Bayern Munich vs Hertha BSC [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk5MDM2OTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmh6bGUwaW91NHFrcnMxbGZzajdyNDRmcg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/inter-2930" group-title="Đang phát" , 02-12-2026 03:00 ⚽ Inter Milan vs Genoa [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MjgzNDk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmpwdWRsMHZxbG93amR0NmM4bnlseDZ3Yw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/inter-2930" group-title="Đang phát" , 02-12-2026 03:00 ⚽ Inter Milan vs Genoa [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MjgzNDk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnJ1ZjN3aXJnc3FncGMxaW8xY2h0Nm5rcA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/inter-2930" group-title="Đang phát" , 02-12-2026 03:00 ⚽ Inter Milan vs Genoa [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MjgzNDk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnpyaWJ5Z2p3MzdpNnJtN3dkaDIydmM5Yw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/coventry-city-117" group-title="Đang phát" , 02-12-2026 03:00 ⚽ Coventry City vs Ipswich Town [LIVE] (SAPPORO)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNzk6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOms1NWU0YTgyeDJmYjh6d3Z3YmEzcTN2OA/index.m3u8
+#EXTINF:-1 , 02-12-2026 03:00 ⚽ South Korea U17 vs Japan U17 (NGƯỜI RÂM)
+#EXTINF:-1 , 02-12-2026 04:30 ⚽ Greece U17 vs Ecuador U17 (NGƯỜI NẶN)
+#EXTINF:-1 , 02-12-2026 05:00 ⚽ Egypt U17 vs Colombia U17 (NGƯỜI CÁO)
+#EXTINF:-1 , 02-12-2026 05:30 ⚽ France U17 vs Uganda U17 (NGƯỜI CAT)
+#EXTINF:-1 , 02-12-2026 07:00 ⚽ VfB Stuttgart vs Dynamo Dresden (NGƯỜI NHỆN)
+#EXTINF:-1 , 02-12-2026 09:45 ⚽ FC Bayern Munich vs Hertha Berlin (NGƯỜI CAT)
+#EXTINF:-1 , 02-12-2026 10:00 ⚽ Coventry City vs Ipswich Town (NGƯỜI CÁO)
+#EXTINF:-1 , 02-12-2026 10:00 ⚽ Inter Milan vs Genoa (NGƯỜI NHỆN)
+#EXTINF:-1 , 02-12-2026 11:15 ⚽ Real Tomayapo vs Club Guabira (NGƯỜI TRÂU)
+#EXTINF:-1 , 02-12-2026 13:20 ⚽ Atletico Bucaramanga vs Deportivo Cali (NGƯỜI SÓI)
+#EXTINF:-1 , 02-12-2026 15:30 ⚽ America de Cali vs Millonarios (NGƯỜI SÓI)
