@@ -1,33 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Đang phát" , 04-12-2026 16:30 ⚽ FC Tokyo vs Kawasaki Frontale [LIVE] (SAPPHIRE)
-https://cdnhls.xbdbotv.live/live/MTk3MTkxODE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnRlZDJoOTI1c3Rna3ExdW5rdjcwOGlrag/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Đang phát" , 04-12-2026 16:30 ⚽ FC Tokyo vs Kawasaki Frontale [LIVE] (ASAHI)
-https://cdnhls.xbdbotv.live/live/MTk3MTkxODE6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9lYzV0YWMxb2x4aWJudDM4dTdmYXZyOA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369" group-title="Đang phát" , 04-12-2026 18:00 ⚽ Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhmcmcwenQ5NHE3MWFoYmdxaW1oMGczbQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="Đang phát" , 04-12-2026 19:00 ⚽ Bhayangkara vs Persija [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk4MTM1ODQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onozb29pMHc1emUyZHlmaHZycWlzdXZkYQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Đang phát" , 04-12-2026 19:00 ⚽ Dewa United vs Madura United [LIVE] (SAPPORO)
-https://cdnhls.xbdbotv.live/live/MTk4MTM1ODU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmt6M2h1bnFkNnQ5ZW5ydGdtbmZkcHRjbg/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Đang phát" , 04-12-2026 19:40 ⚽ NEOM SC vs Al Kholood [LIVE] (HÀU NƯỚNG)
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3ODM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnFhMDlwbm1obXh1YW9qN3YxbWF4NnFmdQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Đang phát" , 04-12-2026 19:40 ⚽ NEOM SC vs Al Kholood [LIVE] (333)
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3ODM6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om4zYmhnODZ0dmgwb3FxNXI3MmVyMmp4NA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-khaleej-12216" group-title="Đang phát" , 04-12-2026 19:55 ⚽ Al Khaleej vs Al Ittihad [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3OTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmY1am9sODlqaTJ4Z2VjbXRiaDBqaDQ2eA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Đang phát" , 04-12-2026 22:15 ⚽ Al Ahli vs Al Faisaly [LIVE] (Vịt Nướng)
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmh5eXBiMXNmdjhmcGF6NmJubnp6dXZqMg/index.m3u8
-#EXTINF:-1 , 04-12-2026 22:30 ⚽ Bali United vs PSM Makassar (NGƯỜI BẠC)
-#EXTINF:-1 , 04-12-2026 23:30 ⚽ FC Tokyo vs Kawasaki Frontale (NGƯỜI THỎ)
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Đang phát" , 05-12-2026 00:00 ⚽ Galatasaray vs Rizespor [LIVE] (SAPPHIRE)
-https://cdnhls.xbdbotv.live/live/MTk3NDY1MzE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOm5zeTVzY2Y4eDZvYnhsbWtyeXBrMmMzbw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Đang phát" , 05-12-2026 00:30 ⚽ Al Nassr vs Al-Qadsiah [LIVE] (TIGER)
 https://cdnhls.xbdbotv.live/live/MTk3Nzg3OTA6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmlveXB2NXB4MmZsbXVqNG1oMmpwcHh2cQ/index.m3u8
-#EXTINF:-1 , 05-12-2026 01:00 ⚽ Cong An Ho Chi Minh FC vs Thep Xanh Nam Dinh (NGƯỜI NẶN)
-#EXTINF:-1 , 05-12-2026 02:00 ⚽ Bhayangkara Presisi vs Persija Jakarta (NGƯỜI BẠC)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-bayern-munchen-503" group-title="Đang phát" , 05-12-2026 02:30 ⚽ Bayern Munich vs SC Paderborn [LIVE] (TÔM CHIÊN)
 https://cdnhls.xbdbotv.live/live/MTk3MzUwOTg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Omt0aHEwYXY1c241ZmdvNzV3ajh6Y3VhZA/index.m3u8
-#EXTINF:-1 , 05-12-2026 02:40 ⚽ NEOM Sports Club vs Al Kholood (NGƯỜI THỎ)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bologna-8513" group-title="Đang phát" , 05-12-2026 02:45 ⚽ Bologna vs AS Roma [LIVE] (SAPPHIRE)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0ODc6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmhpeHRwb2xmeGpyM2p2ZnhtY2NiYmtzNw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bologna-8513" group-title="Đang phát" , 05-12-2026 02:45 ⚽ Bologna vs AS Roma [LIVE] (ASAHI)
@@ -36,14 +11,8 @@ https://cdnhls.xbdbotv.live/live/MTk3MTM0ODc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om0
 https://cdnhls.xbdbotv.live/live/MTk3MTM0ODc6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnc0bmgzYzI4dHFtb2V4cDF1ZmZtYzYzdw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/toulouse-289" group-title="Đang phát" , 05-12-2026 02:45 ⚽ Toulouse FC vs Paris Saint-Germain [LIVE] (HÀU NƯỚNG)
 https://cdnhls.xbdbotv.live/live/MTk3MTU1MjI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmw1aGFwM2s4Y29pcGRuOWcwaGRid2tyNQ/index.m3u8
-#EXTINF:-1 , 05-12-2026 02:55 ⚽ Al Khaleej Club vs Al Ittihad Club (NGƯỜI TRÂU)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-alaves-2975" group-title="Đang phát" , 05-12-2026 03:00 ⚽ Deportivo Alavés vs Espanyol [LIVE] (Vịt Nướng)
 https://cdnhls.xbdbotv.live/live/MTk3MzI2MDI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnR5anNyMXE2d290bHZva2JtZnFhYWRmdw/index.m3u8
-#EXTINF:-1 , 05-12-2026 04:00 ⚽ NK Aluminij vs NS Mura (NGƯỜI NẶN)
-#EXTINF:-1 , 05-12-2026 05:00 ⚽ Serbia U17 vs France U17 (NGƯỜI RÂM)
-#EXTINF:-1 , 05-12-2026 06:00 ⚽ Japan U17 vs Colombia U17 (NGƯỜI TRÂU)
-#EXTINF:-1 , 05-12-2026 06:00 ⚽ Shakhtar Donestk vs Kryvbas (NGƯỜI CAT)
-#EXTINF:-1 , 05-12-2026 06:30 ⚽ Dynamo Makhachkala vs Krylya Sovetov (NGƯỜI NHỆN)
 #EXTINF:-1 , 05-12-2026 07:30 ⚽ Al Nassr vs Al Qadsiah (NGƯỜI RÂM)
 #EXTINF:-1 , 05-12-2026 08:00 ⚽ Molde vs Viking (NGƯỜI CÁO)
 #EXTINF:-1 , 05-12-2026 09:00 ⚽ SC Telstar vs Groningen (NGƯỜI TRÂU)
@@ -52,3 +21,30 @@ https://cdnhls.xbdbotv.live/live/MTk3MzI2MDI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnR
 #EXTINF:-1 , 05-12-2026 10:00 ⚽ Deportivo Alavés vs Espanyol (NGƯỜI CÁO)
 #EXTINF:-1 , 05-12-2026 13:00 ⚽ Club Guaraní vs Club Sportivo Trinidense (NGƯỜI SÓI)
 #EXTINF:-1 , 05-12-2026 15:30 ⚽ Universitario De Deportes vs Sport Huancayo (NGƯỜI SÓI)
+#EXTINF:-1 , 05-12-2026 18:00 ⚽ JEF United Chiba vs Kashima Antlers (NGƯỜI BẠC)
+#EXTINF:-1 , 05-12-2026 19:00 ⚽ Tokyo Verdy vs Kyoto Sanga (NGƯỜI SÓI)
+#EXTINF:-1 , 05-12-2026 19:00 ⚽ Gimcheon Sangmu Football Club vs Pohang Steelers (NGƯỜI NẶN)
+#EXTINF:-1 , 05-12-2026 20:00 ⚽ Cerezo Osaka vs Mito Hollyhock (NGƯỜI BẠC)
+#EXTINF:-1 , 05-12-2026 22:30 ⚽ Persijap Jepara vs Arema FC (NGƯỜI THỎ)
+#EXTINF:-1 , 05-12-2026 22:40 ⚽ Western Sydney Wandereres vs Perth Glory (NGƯỜI TRÂU)
+#EXTINF:-1 , 06-12-2026 00:00 ⚽ Hoang Anh Gia Lai vs Truong Tuoi Dong Nai (NGƯỜI CAT)
+#EXTINF:-1 , 06-12-2026 01:00 ⚽ Bac Ninh FC vs Hong Linh Ha Tinh (NGƯỜI TRÂU)
+#EXTINF:-1 , 06-12-2026 02:30 ⚽ Chelsea vs Liverpool (NGƯỜI CAT)
+#EXTINF:-1 , 06-12-2026 03:00 ⚽ Racing Santander vs Deportivo La Coruna (NGƯỜI NHỆN)
+#EXTINF:-1 , 06-12-2026 04:00 ⚽ Monza vs Como (NGƯỜI THỎ)
+#EXTINF:-1 , 06-12-2026 04:30 ⚽ Bayer 04 Leverkusen vs Borussia Monchengladbach (NGƯỜI CÁO)
+#EXTINF:-1 , 06-12-2026 05:00 ⚽ Manchester United vs Coventry City (NGƯỜI RÂM)
+#EXTINF:-1 , 06-12-2026 05:00 ⚽ Manchester United vs Coventry City (NGƯỜI NHỆN)
+#EXTINF:-1 , 06-12-2026 05:00 ⚽ Leeds United vs Ipswich Town (NGƯỜI CAT)
+#EXTINF:-1 , 06-12-2026 05:00 ⚽ Bournemouth AFC vs Hull City (NGƯỜI NẶN)
+#EXTINF:-1 , 06-12-2026 05:00 ⚽ Aston Villa vs Crystal Palace (NGƯỜI BẠC)
+#EXTINF:-1 , 06-12-2026 06:15 ⚽ LOSC Lille vs AJ Auxerre (NGƯỜI THỎ)
+#EXTINF:-1 , 06-12-2026 07:00 ⚽ Frosinone vs Inter Milan (NGƯỜI NẶN)
+#EXTINF:-1 , 06-12-2026 07:30 ⚽ Nottingham Forest vs Brighton Hove Albion (NGƯỜI NHỆN)
+#EXTINF:-1 , 06-12-2026 07:30 ⚽ Villarreal CF vs Real Sociedad (NGƯỜI CÁO)
+#EXTINF:-1 , 06-12-2026 09:45 ⚽ Napoli vs Lecce (NGƯỜI TRÂU)
+#EXTINF:-1 , 06-12-2026 10:00 ⚽ Brentford vs Manchester City (NGƯỜI CAT)
+#EXTINF:-1 , 06-12-2026 10:00 ⚽ FC Barcelona vs RC Celta (NGƯỜI RÂM)
+#EXTINF:-1 , 06-12-2026 11:00 ⚽ Deportivo Cali vs America de Cali (NGƯỜI CÁO)
+#EXTINF:-1 , 06-12-2026 14:00 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI)
+#EXTINF:-1 , 06-12-2026 17:00 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI)
