@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 , 07-12-2026 13:30 ⚽ Vancouver Whitecaps vs San Jose Earthquakes (NGƯỜI SÓI)
-#EXTINF:-1 , 07-12-2026 15:00 ⚽ Rosario Central vs Boca Juniors (NGƯỜI BẠC)
-#EXTINF:-1 , 07-12-2026 16:07 ⚽ Club Deportivo Guadalajara vs Rayados de Monterrey (NGƯỜI SÓI)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shb-a-nang-15024" group-title="Đang phát" , 07-12-2026 18:00 ⚽ SHB Đà Nẵng vs Thể Công-Viettel [LIVE] (HÀU NƯỚNG)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NjQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmJjbnlncjJxaHk3czE1cW81ajNzb3J0aA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618" group-title="Đang phát" , 07-12-2026 20:40 ⚽ Abha vs Al Kholood [LIVE] (Lẩu Ếch)
@@ -10,7 +7,6 @@ https://cdnhls.xbdbotv.live/live/MTk3Nzg3NTU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJ
 https://cdnhls.xbdbotv.live/live/MTk3Nzg3NTU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmwyMnRoNnQwMWJqcmtqemFyaTZlYmt4bw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/pakhtakor-3970" group-title="Đang phát" , 07-12-2026 20:45 ⚽ Pakhtakor Tashkent vs Tractor Sazi [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk4NjcwNjg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnJnd2l5Nm91cW5qb2N4MmMybm1rYXRnag/index.m3u8
-#EXTINF:-1 , 07-12-2026 22:30 ⚽ Rans Nusantara FC vs Barito Putera (NGƯỜI BẠC)
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-wasl-6931" group-title="Đang phát" , 07-12-2026 23:00 ⚽ Al Wasl vs Al Ittihad [LIVE] (Vịt Nướng)
 https://cdnhls.xbdbotv.live/live/MTk4NjcwNjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmw0d2ljYjl1cXdkcHp1ZndsOWVydW81Zw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alqadsiah-13092" group-title="Đang phát" , 07-12-2026 23:00 ⚽ Al-Qadsiah vs Al Shamal SC [LIVE] (TIGER)
