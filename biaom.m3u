@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/b996b7d8-faf1-4d23-8691-de89a0cb6005" group-title="Sắp diễn ra" , 09-12-2026 13:00 ⚽ Universitario De Deportes vs Alianza Lima (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/deportes-lima-peru1/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/4797bd0a-9e94-489b-907b-1fb0ab1c39c9" group-title="Sắp diễn ra" , 09-12-2026 15:15 ⚽ Millonarios vs Deportivo Cali (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/millon-dcali-cate/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gamba-osaka-14754" group-title="Đang phát" , 09-12-2026 16:00 ⚽ Gamba Osaka vs Urawa Red Diamonds [LIVE] (SAPPHIRE)
-https://cdnhls.xbdbotv.live/live/MTk4OTc2NDg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRtd3Q4ZHRmcjB1MnZzOXFxdmRpejhuaA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Đang phát" , 09-12-2026 16:30 ⚽ Machida Zelvia vs Tokyo Verdy [LIVE] (Lẩu Ếch)
 https://cdnhls.xbdbotv.live/live/MTk4OTc2NTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmk4bjJhNHh6cXc5Mzhpc3hhNHN3aTR5MA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kashima-antlers-3690" group-title="Đang phát" , 09-12-2026 17:00 ⚽ Kashima Antlers vs Cerezo Osaka [LIVE] (Vịt Nướng)
