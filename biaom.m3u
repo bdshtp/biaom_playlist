@@ -1,24 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/a73d5e80-072d-4189-aed9-9acff737a8a0" group-title="Sắp diễn ra" , 14-12-2026 12:00 ⚽ Alianza Lima vs Universitario De Deportes (NGƯỜI TRÂU)
-https://hls.lauthaitv.cc/live/alian-deportes-peru/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/35d46f0a-e4f1-4980-82bb-9a4e1f2bfa0f" group-title="Sắp diễn ra" , 14-12-2026 13:00 ⚽ Colon de Santa Fe vs Deportivo Madryn (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/colon-deport-argprim/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" group-title="Đang phát" , 14-12-2026 15:30 ⚽ PSIM Yogyakarta vs Arema [LIVE] (SAPPHIRE)
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmw3dm45Y2JmdnB6YXFpdXpxOGxkMjZqcw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persita-18216" group-title="Đang phát" , 14-12-2026 15:30 ⚽ Persita vs Bhayangkara [LIVE] (TIGER)
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MDU6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmFxb2RwamJzNjVndjhxZDJiMXZvOGx1ZQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="Sắp diễn ra" , 14-12-2026 16:07 ⚽ Club Deportivo Guadalajara vs Cruz Azul (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/guada-cruz-mexliga/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persik-kediri-7162" group-title="Đang phát" , 14-12-2026 19:00 ⚽ Persik Kediri vs Persijap [LIVE] (SAPPORO)
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MDg6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnJ1ZmttMDE5amdlN2d4cmdjdWhneXJkNA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Đang phát" , 14-12-2026 19:00 ⚽ Persib vs PSS Sleman [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MDc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9jNHMxYmNxaGdsejczbmR1dHdkangwdQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/8c7761d2-3b28-4cdd-841c-cf37f4fc9930" group-title="Sắp diễn ra" , 14-12-2026 22:30 ⚽ PSIM Yogyakarta vs Arema FC (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/psim-arema-idnsup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/8cd56321-f9b0-4a5f-b5a1-da2df3026f1f" group-title="Sắp diễn ra" , 14-12-2026 22:30 ⚽ Persita Tangerang vs Bhayangkara Presisi (NGƯỜI TRÂU)
-https://hls.lauthaitv.cc/live/persita-bhayang-idnsup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/16df74bf-4e97-403e-bb92-138f1467bcb3" group-title="Sắp diễn ra" , 14-12-2026 23:00 ⚽ Yangon United vs Shan United (NGƯỜI THỎ)
-https://hls.lauthaitv.cc/live/yangon-shan-myapro/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gaziantep-fk-4192" group-title="Đang phát" , 15-12-2026 00:00 ⚽ Gaziantep F.K. vs Beşiktaş [LIVE] (Vịt Nướng)
 https://cdnhls.xbdbotv.live/live/MTk3NDY1Mjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnQ5ZWpid2psdGVjc3A4OWhzajUzYmc3MQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" group-title="Đang phát" , 15-12-2026 00:30 ⚽ Atalanta vs Genoa [LIVE] (Lẩu Ếch)
@@ -49,7 +33,7 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnR
 https://hls.lauthaitv.cc/live/sanat-gohar-irnpro/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/c94f128d-fa6b-4e89-bdb8-b32c13e41b01" group-title="Sắp diễn ra" , 15-12-2026 05:00 ⚽ Smouha SC vs Zamalek SC (NGƯỜI LỬNG)
 https://hls.lauthaitv.cc/live/smouha-zamalek-egyprem/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/f46565ce-d485-4ad6-8b8a-5ed6640a33cc" group-title="Sắp diễn ra" , 15-12-2026 06:00 ⚽ FC Karpaty Lviv vs Kryvbas (NGƯỜI NẶN)
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/f46565ce-d485-4ad6-8b8a-5ed6640a33cc" group-title="Sắp diễn ra" , 15-12-2026 06:00 ⚽ FC Karpaty Lviv vs Kryvbas (NGƯỜI BẠC)
 https://hls.lauthaitv.cc/live/lviv-kryv-ukrprem/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/a575a258-075a-480b-96df-9ba6a07f1d1a" group-title="Sắp diễn ra" , 15-12-2026 06:00 ⚽ Slavia Sofia vs CSKA Sofia (NGƯỜI CAT)
 https://hls.lauthaitv.cc/live/slavia-cska-bulcup/index.m3u8
