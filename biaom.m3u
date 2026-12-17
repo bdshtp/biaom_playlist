@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/napoli-597" group-title="Đang phát" , 17-12-2026 03:00 ⚽ Napoli vs Fiorentina [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk3MjgzNDI6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhmemp6MWVqZHVnaDV0bzcycjN6MHdoag/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/fd9a2b2e-6259-4e39-afc5-3994836a27fe" group-title="Sắp diễn ra" , 17-12-2026 10:45 ⚽ Sporting CP vs Atletico Clube Purtugal (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/sporting-atlcp-porcup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/2c9754e1-ff45-4ffc-9660-609ff70f490b" group-title="Sắp diễn ra" , 17-12-2026 14:30 ⚽ Atletico Bucaramanga vs Independiente Santa Fe (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/bucara-santafe-cate/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ong-a-thanh-hoa-11246" group-title="Đang phát" , 17-12-2026 17:00 ⚽ Đông Á Thanh Hoá vs Hà Nội [LIVE] (333)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NzQ6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om43NWF6YzBoOG5uZzE1eXltdHJzaHM3bA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hong-linh-ha-tinh-12296" group-title="Đang phát" , 17-12-2026 18:00 ⚽ Hồng Lĩnh Hà Tĩnh vs Ninh Bình [LIVE] (NEM NƯỚNG )
@@ -65,7 +59,7 @@ https://hls.lauthaitv.cc/live/sepa-arak-irnpro/index.m3u8
 https://hls.lauthaitv.cc/live/riyad-itti-ksapro/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/d8bcf35e-ee8e-4aab-ab9b-6e29a6fcc40d" group-title="Sắp diễn ra" , 18-12-2026 06:00 ⚽ Al Shamal vs Shabab Al Ahli (NGƯỜI NẶN)
 https://hls.lauthaitv.cc/live/shamal-ahli-uaeqatsup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/ea6a9899-3b52-483e-9f72-564ecc319d15" group-title="Sắp diễn ra" , 18-12-2026 07:30 ⚽ Al Hilal vs Abha (NGƯỜI LỬNG)
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/ea6a9899-3b52-483e-9f72-564ecc319d15" group-title="Sắp diễn ra" , 18-12-2026 06:00 ⚽ Al Hilal vs Abha (NGƯỜI LỬNG)
 https://hls.lauthaitv.cc/live/hilal-abha-ksapro/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/14df40c0-1d45-4ec8-a1cd-b0637782d73b" group-title="Sắp diễn ra" , 18-12-2026 09:00 ⚽ Uniao Leiria vs FC Porto (NGƯỜI CAT)
 https://hls.lauthaitv.cc/live/uniao-porto-porcup/index.m3u8
