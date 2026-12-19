@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="Đang phát" , 19-12-2026 15:40 ⚽ Melbourne City vs Melbourne Victory [LIVE] (Wasabi)
 https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzk6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Om5idG1wemQ4bW1xeXR5ZnNkNGtkMzNrcg/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/32cde353-0b61-423d-9465-8d4e8487a024" group-title="Sắp diễn ra" , 19-12-2026 16:00 ⚽ Vancouver Whitecaps vs New England Revolution (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/vancou-neweng-mls/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="Sắp diễn ra" , 19-12-2026 18:00 ⚽ Wellington Phoenix vs Auckland FC (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/wellington-auckland-aleague/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/288b3992-3125-452a-a9ed-f646f7c58563" group-title="Sắp diễn ra" , 19-12-2026 19:00 ⚽ Mito Hollyhock vs FC Tokyo (NGƯỜI NẶN)
-https://hls.lauthaitv.cc/live/mito-tokyo-j1/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 19-12-2026 19:30 ⚽ Brentford vs Newcastle United [LIVE] (Lẩu Ếch)
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhkY3BkNWJsZWpnNGZrMHhsNzIyNDE4bw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 19-12-2026 19:30 ⚽ Brentford vs Newcastle United [LIVE] (Vịt Nướng)
@@ -15,8 +9,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnQwMnJkaGtibWR3eWtzeTd0azMxcWd2eA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sevilla-676" group-title="Đang phát" , 19-12-2026 20:00 ⚽ Sevilla vs Racing Santander [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk3MzI1NzQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmNrNjRoMmRuZ2N5MHJtYzJidnZmaWdrcw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/7cfadf9b-7477-48fa-89be-e28f2ef6bad6" group-title="Sắp diễn ra" , 19-12-2026 20:00 ⚽ Vissel Kobe vs Yokohama F.Marinos (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/vissel-yoko-j1/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sassuolo-2714" group-title="Đang phát" , 19-12-2026 21:00 ⚽ Sassuolo vs Parma [LIVE] (TÔM CHIÊN)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0NjA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmY3MzNoMzN4bDh1b2kyeWE1ZDBvNXByNw/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="Sắp diễn ra" , 19-12-2026 21:00 ⚽ Kawasaki Frontale vs Kashiwa Reysol (NGƯỜI SÓI)
