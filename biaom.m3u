@@ -1,20 +1,56 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="Sắp diễn ra" , 20-12-2026 16:00 ⚽ Wellington Phoenix Women vs Brisbane Roar Women (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/well-bris-ausw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Đang phát" , 20-12-2026 15:00 ⚽ Adelaide United vs Newcastle Jets [LIVE] (Cá Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnVxZTZ4eXR2c3VhMGpsZHludHgxYmk3MQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/truong-tuoi-ong-nai-128550" group-title="Đang phát" , 20-12-2026 18:00 ⚽ Trường Tươi Đồng Nai vs Sông Lam Nghệ An [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk4NzI5Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnR4aTlrdGw5bjgzZHNuY2h0NGIxdW05bQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Đang phát" , 20-12-2026 18:30 ⚽ Fiorentina vs Bologna [LIVE] (SAPPORO)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRhOGx1dmt0dnhqNXBnM3hvaTd5NnlobA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Đang phát" , 20-12-2026 20:00 ⚽ Rayo Vallecano vs Málaga [LIVE] (Cá Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MzI1NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnMwOWd5dmNodWZrYWdodTRrbXl6ZGRtZQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5e20f7d3-02ae-4e0e-9094-48ec6aca046e" group-title="Sắp diễn ra" , 20-12-2026 20:00 ⚽ Sydney FC Women vs Central Coast Mariners Women (NGƯỜI THỎ)
 https://hls.lauthaitv.cc/live/syd-central-ausw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/torino-613" group-title="Đang phát" , 20-12-2026 21:00 ⚽ Torino FC vs Cagliari [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmN1c25kOXYxZGxyZzZrdzlrbXJ2M281Nw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sunderland-3" group-title="Đang phát" , 20-12-2026 21:00 ⚽ Sunderland vs Crystal Palace [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDQ6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmdhYmZ6MDd4bWFqaHFkeW96MHUzaThzbQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/nottingham-forest-63" group-title="Đang phát" , 20-12-2026 21:00 ⚽ Nottingham Forest vs Everton [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9lM3RwYTh1b2Vxbnp2ajJyZzNrb3ZoNA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Đang phát" , 20-12-2026 21:00 ⚽ Brighton & Hove Albion vs Ipswich Town [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnp1NXFnMW9paDF5NzhlOHQydzhzazg4OQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/9603ae5f-ae0f-4297-878c-a55446a52f9b" group-title="Sắp diễn ra" , 20-12-2026 22:00 ⚽ Adelaide United vs Newcastle Jets (NGƯỜI TRÂU)
 https://hls.lauthaitv.cc/live/adelai-new-aleague/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/celta-de-vigo-36" group-title="Đang phát" , 20-12-2026 22:15 ⚽ Celta Vigo vs Atlético Madrid [LIVE] (Cá Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MzI1ODA6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmx6bG1nZHJ4bmNuN3htejVmaDJ1MWlzZQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/32f1ce73-f710-4d16-adf9-826f9d018f97" group-title="Sắp diễn ra" , 20-12-2026 22:30 ⚽ Arema FC vs Persib Bandung (NGƯỜI THỎ)
 https://hls.lauthaitv.cc/live/arema-persib-idnsup/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Đang phát" , 20-12-2026 23:00 ⚽ Al Nassr vs Al Kholood [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk4OTcxOTA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOndxMHhjMGxjZXF4MjB5ZHE4Njh0bnd3Zg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Đang phát" , 20-12-2026 23:30 ⚽ Arsenal vs Manchester United [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh3MjVndm53bTI0a25hbjJnbnZ2eGxiOQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Đang phát" , 20-12-2026 23:30 ⚽ Arsenal vs Manchester United [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwxMGxrdW43cHh0bzBibjlldzF2M3MxaQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Đang phát" , 20-12-2026 23:30 ⚽ Arsenal vs Manchester United [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI5b24ydTBveTZhNDdwdzRtb2hrNDR3dg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="Đang phát" , 21-12-2026 00:00 ⚽ Genoa vs Udinese [LIVE] (TIGER)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmFidjBicmU2aGswMzRndHNyeTI4MGV2Mw/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/b4938193-41cf-47d8-80e1-9e63470e7a25" group-title="Sắp diễn ra" , 21-12-2026 00:30 ⚽ Genclerbirligi vs Corum FK (NGƯỜI TRÂU)
 https://hls.lauthaitv.cc/live/gencl-corum-tursup/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/3d3a7d97-5e5a-4c32-a2b1-c47bdca9e19a" group-title="Sắp diễn ra" , 21-12-2026 01:00 ⚽ Truong Tuoi Dong Nai vs Song Lam Nghe An (NGƯỜI SÓI)
 https://hls.lauthaitv.cc/live/ttdn-slna-vleague/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/schalke-04-67" group-title="Đang phát" , 21-12-2026 01:30 ⚽ Schalke 04 vs Borussia Mönchengladbach [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MzUwNzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmNmdGhwNnR2dGo1YWNwNm9hbDNqNnhlYQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/c62ad052-6c5d-43a1-8db7-b58b1b58e1d1" group-title="Sắp diễn ra" , 21-12-2026 01:30 ⚽ Fiorentina vs Bologna (NGƯỜI LỬNG)
 https://hls.lauthaitv.cc/live/fio-bologna-seriea/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/e7d613d3-9945-46e0-bda1-246eebfcd594" group-title="Sắp diễn ra" , 21-12-2026 02:30 ⚽ Hannover 96 vs FC Kaiserslautern (NGƯỜI CÁO)
 https://hls.lauthaitv.cc/live/hanno-kaiser-bun2/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" group-title="Đang phát" , 21-12-2026 02:45 ⚽ Atalanta vs Napoli [LIVE] (Wasabi)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Đang phát" , 21-12-2026 03:00 ⚽ Deportivo La Coruña vs Real Madrid [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Đang phát" , 21-12-2026 03:00 ⚽ Deportivo La Coruña vs Real Madrid [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="Đang phát" , 21-12-2026 03:00 ⚽ Deportivo La Coruña vs Real Madrid [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/7ff81637-3335-46b9-a471-8c0773ec7468" group-title="Sắp diễn ra" , 21-12-2026 03:00 ⚽ Rayo Vallecano vs Malaga (NGƯỜI SÓI)
 https://hls.lauthaitv.cc/live/rayo-malaga-laliga/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/67b9b299-c39c-485c-b901-2b8d1d580b2f" group-title="Sắp diễn ra" , 21-12-2026 04:00 ⚽ Nottingham Forest vs Everton (NGƯỜI LỬNG)
