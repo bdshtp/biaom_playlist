@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Đang phát" , 20-12-2026 03:00 ⚽ FC Barcelona vs Real Sociedad [LIVE] (Vịt Nướng)
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnh5N3cyOGZvN2lzbmRyN2w3bWplbzVycA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Đang phát" , 20-12-2026 03:00 ⚽ FC Barcelona vs Real Sociedad [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Omo1cW1tb3J5OWVtMmdna3VyZ2l4YXkyZA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Đang phát" , 20-12-2026 03:00 ⚽ FC Barcelona vs Real Sociedad [LIVE] (ASAHI)
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnU0czB3ZGVuZzNxMWd3c280ZG5yaTk3cw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/a9c892be-f94e-4bf3-ae67-a4b40b38c034" group-title="Sắp diễn ra" , 20-12-2026 12:30 ⚽ River Plate vs Belgrano (NGƯỜI CÁO)
-https://hls.lauthaitv.cc/live/river-belgra-argct/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/6f21005b-2b71-4298-a521-2288df815b6d" group-title="Sắp diễn ra" , 20-12-2026 13:00 ⚽ Deportiva Once Caldas vs America de Cali (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/caldas-acali-colcopa/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="Sắp diễn ra" , 20-12-2026 16:00 ⚽ Wellington Phoenix Women vs Brisbane Roar Women (NGƯỜI BẠC)
 https://hls.lauthaitv.cc/live/well-bris-ausw/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5e20f7d3-02ae-4e0e-9094-48ec6aca046e" group-title="Sắp diễn ra" , 20-12-2026 20:00 ⚽ Sydney FC Women vs Central Coast Mariners Women (NGƯỜI THỎ)
