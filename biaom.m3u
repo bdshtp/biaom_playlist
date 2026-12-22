@@ -1,26 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" group-title="Đang phát" , 22-12-2026 15:30 ⚽ PSIM Yogyakarta vs Garudayaksa FC [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRwMWliNjVreHI3bXUyMG05MTRkNzVpMw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/malut-united-270737" group-title="Đang phát" , 22-12-2026 15:30 ⚽ Malut United vs PSS Sleman [LIVE] (Cá Nướng)
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MTk6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnd5dTZnN2g3Mm8zamdpNmZ0ZmdpMHU4YQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Đang phát" , 22-12-2026 15:30 ⚽ Dewa United vs Bali United [LIVE] (Wasabi)
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjE6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnJnZGxic3M1aDRxZnM1a3lnejR0eHdzbw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hoang-anh-gia-lai-2847" group-title="Đang phát" , 22-12-2026 17:00 ⚽ Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh [LIVE] (HÀU NƯỚNG)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnkxbXEzb3FpMHFhNDhza3d6cWlrZDh6cA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Đang phát" , 22-12-2026 18:00 ⚽ Ninh Bình vs Thể Công-Viettel [LIVE] (NEM NƯỚNG )
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms4OWlqc2tvdmVreHcwczJlZ3diNGJrbQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Đang phát" , 22-12-2026 18:00 ⚽ Ninh Bình vs Thể Công-Viettel [LIVE] (Cá Nướng)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmluc29vbG91ZTJwejFvcmk0bjhocWk2dA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Đang phát" , 22-12-2026 18:00 ⚽ Ninh Bình vs Thể Công-Viettel [LIVE] (Wasabi)
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Đang phát" , 22-12-2026 18:00 ⚽ Ninh Bình vs Thể Công-Viettel [LIVE] (TÔM CHIÊN)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnBkcGM2d2g3Z3FqN3BkamQwb3lpcTFycw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persijap-15028" group-title="Đang phát" , 22-12-2026 19:00 ⚽ Persijap vs Persija [LIVE] (Vịt Nướng)
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MjM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnhtbndqMWtpa3V2ODV0OHZlcjd4a2VvYQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persebaya-surabaya-18240" group-title="Đang phát" , 22-12-2026 19:00 ⚽ Persebaya Surabaya vs Persik Kediri [LIVE] (HÀU NƯỚNG)
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MjI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnU0b2s0OWdvZHhnMXRmOGc2NG03Mmt2Nw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/8c7761d2-3b28-4cdd-841c-cf37f4fc9930" group-title="Sắp diễn ra" , 22-12-2026 22:30 ⚽ PSIM Yogyakarta vs Garudayaksa FC (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/psim-garu-idnsup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/0108ceff-8205-4c3f-a252-f7b3f258f7ef" group-title="Sắp diễn ra" , 22-12-2026 22:30 ⚽ Dewa United FC vs Bali United (NGƯỜI TRÂU)
-https://hls.lauthaitv.cc/live/dewa-deli-idnsup/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/d25e5be8-b4d6-4312-a410-1d9a48c9ec0b" group-title="Sắp diễn ra" , 23-12-2026 00:00 ⚽ Hoang Anh Gia Lai vs Hong Linh Ha Tinh (NGƯỜI NẶN)
 https://hls.lauthaitv.cc/live/hagl-hlht-vleague/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fenerbahce-88" group-title="Đang phát" , 23-12-2026 00:30 ⚽ Fenerbahçe vs 24 Erzincanspor [LIVE] (Cá Nướng)
