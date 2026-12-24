@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lamphun-warrior-236690" group-title="Đang phát" , 24-12-2026 19:00 ⚽ Lamphun Warrior vs Ratchaburi Mitrphol FC [LIVE] (Vịt Nướng)
-https://cdnhls.xbdbotv.live/live/MTk3NjQ3NzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOndxcTJscmxzcTU2ang3bGt1cnN1a3ozOA/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/trabzonspor-688" group-title="Đang phát" , 24-12-2026 23:00 ⚽ Trabzonspor vs Sebat Gençlikspor [LIVE] (ASAHI)
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNDc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmplcGhxMGR3dTJ4ZGVoMnB2cDFmOXVpdw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/trabzonspor-688" group-title="Đang phát" , 24-12-2026 23:00 ⚽ Trabzonspor vs Sebat Gençlikspor [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNDc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om5sbGY3ajY4aGt2Nno4NmNsYTY4eXowaw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (NEM NƯỚNG )
 https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnZhMHpvaHFlaTBhaG45eTIyY3VpNnA2dQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (Wasabi)
@@ -13,21 +7,25 @@ https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnM
 https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnF6b2h1NXE1MDZjdmVjOGs3djc1OTd2YQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (TIGER)
 https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnV4bjg4MTM3NWN4cnp0M2V2MnNmNGlvYw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/33277983-e889-4dd8-9fb6-6192a22d741d" group-title="Sắp diễn ra" , 25-12-2026 02:00 ⚽ Lamphun Warriors vs Ratchaburi FC (NGƯỜI NẶN)
-https://hls.lauthaitv.cc/live/lamphun-ratcha-thait1/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/b0aa3f56-2b91-42bf-9ded-6a0c76af9fe4" group-title="Sắp diễn ra" , 25-12-2026 02:00 ⚽ Ankara Keciorengucu vs Kocaelispor (NGƯỜI KHỈ)
-https://hls.lauthaitv.cc/live/kecio-kocae-turcup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/07973f62-a9f0-42f6-9853-dcc8411bb014" group-title="Sắp diễn ra" , 25-12-2026 03:00 ⚽ Paykan vs Sepahan (NGƯỜI THỎ)
-https://hls.lauthaitv.cc/live/paykan-sepa-irnpro/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="Sắp diễn ra" , 25-12-2026 04:00 ⚽ Goztepe vs Corum FK (NGƯỜI NHỆN)
-https://hls.lauthaitv.cc/live/gozte-corum-turcup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/a3c24c4c-4240-401e-807b-beeb1c9fd715" group-title="Sắp diễn ra" , 25-12-2026 05:00 ⚽ Al Ittihad vs ZED FC (NGƯỜI NẶN)
-https://hls.lauthaitv.cc/live/itti-zed-egyprem/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/9fd73352-592e-4108-ad1d-27227dd46df0" group-title="Sắp diễn ra" , 25-12-2026 05:35 ⚽ Al Sharjah vs Al-Ain FC (NGƯỜI SÓI)
-https://hls.lauthaitv.cc/live/shar-ain-auepro/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/9d3c1f17-eeed-469e-8944-1191089b71da" group-title="Sắp diễn ra" , 25-12-2026 06:00 ⚽ Trabzonspor vs Sebat Genclikspor (NGƯỜI CAT)
-https://hls.lauthaitv.cc/live/trab-sepat-turcup/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/f0d8fb72-1fa1-4eb5-a2bf-58c89d7dc933" group-title="Sắp diễn ra" , 25-12-2026 07:30 ⚽ Besiktas JK vs Eskisehirspor (NGƯỜI LỬNG)
-https://hls.lauthaitv.cc/live/besik-eski-turcup/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/4e545aea-efc2-4262-b635-b573b107907c" group-title="Sắp diễn ra" , 25-12-2026 08:00 ⚽ Ceramica Cleopatra FC vs Al Ahly FC (NGƯỜI CÁO)
 https://hls.lauthaitv.cc/live/ceramica-ahly-egyprem/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/bcb0606e-0d80-463a-90fc-1e42e19f80da" group-title="Sắp diễn ra" , 25-12-2026 23:00 ⚽ Ayeyawady united vs Shan United (NGƯỜI BẠC)
+https://hls.lauthaitv.cc/live/ayeya-shan-myapro/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5cc55d59-c8d8-461f-bc72-ef61ce6dfd3c" group-title="Sắp diễn ra" , 26-12-2026 01:00 ⚽ Al Shorta vs Al Quwa Al Jawiya (NGƯỜI TRÂU)
+https://hls.lauthaitv.cc/live/shorta-quwa-irq/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/25dafec7-eb6b-42c0-ac37-7c5c3517c2d3" group-title="Sắp diễn ra" , 26-12-2026 01:30 ⚽ Nassaji Mazandaran vs Sanat-Naft (NGƯỜI THỎ)
+https://hls.lauthaitv.cc/live/nassa-sanat-irnpro/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/38236111-2589-453f-b03d-04f7cd5d70f5" group-title="Sắp diễn ra" , 26-12-2026 02:15 ⚽ Cong An Ha Noi FC vs Bac Ninh FC (NGƯỜI KHỈ)
+https://hls.lauthaitv.cc/live/cahn-bacninh-vleague/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/caa0666b-d2ea-4da0-8eac-3d9b09da607d" group-title="Sắp diễn ra" , 26-12-2026 02:45 ⚽ Persepolis vs Chadormalu SC (NGƯỜI NẶN)
+https://hls.lauthaitv.cc/live/perse-chador-irnpro/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8" group-title="Sắp diễn ra" , 26-12-2026 02:50 ⚽ Al-Jazira(UAE) vs Al-Dhafra (NGƯỜI SÓI)
+https://hls.lauthaitv.cc/live/jazi-dhafra-uaepro/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/b734d20a-e797-4228-85eb-0e5c27705d65" group-title="Sắp diễn ra" , 26-12-2026 03:30 ⚽ Al Zawraa vs Al Karma (NGƯỜI LỬNG)
+https://hls.lauthaitv.cc/live/zawra-karma-irq/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/bce88266-b3ed-4473-bd1b-41db6e7c6b12" group-title="Sắp diễn ra" , 26-12-2026 05:00 ⚽ Al-Mina'a SC vs Al Jolan SC (NGƯỜI NHỆN)
+https://hls.lauthaitv.cc/live/mina-jolan-irq/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/104cfe23-706c-44b4-ad30-dea55a013e2e" group-title="Sắp diễn ra" , 26-12-2026 05:00 ⚽ Manama Club vs Najma Manama (NGƯỜI CAT)
+https://hls.lauthaitv.cc/live/manama-najma-bhrprem/index.m3u8
+#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/190d9837-341c-4054-96a0-a51141b985ff" group-title="Sắp diễn ra" , 26-12-2026 05:40 ⚽ Shabab Al Ahli vs Al Wahda FC (NGƯỜI BẠC)
+https://hls.lauthaitv.cc/live/shabab-wahda-uaepro/index.m3u8
