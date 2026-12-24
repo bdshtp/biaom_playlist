@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnZhMHpvaHFlaTBhaG45eTIyY3VpNnA2dQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (Wasabi)
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnM2Z3BicDJub3NwYjZibHg3N2szM3M4Yw/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnF6b2h1NXE1MDZjdmVjOGs3djc1OTd2YQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="Đang phát" , 25-12-2026 00:30 ⚽ Beşiktaş vs Eskişehirspor [LIVE] (TIGER)
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTA6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnV4bjg4MTM3NWN4cnp0M2V2MnNmNGlvYw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/4e545aea-efc2-4262-b635-b573b107907c" group-title="Sắp diễn ra" , 25-12-2026 08:00 ⚽ Ceramica Cleopatra FC vs Al Ahly FC (NGƯỜI CÁO)
-https://hls.lauthaitv.cc/live/ceramica-ahly-egyprem/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/bcb0606e-0d80-463a-90fc-1e42e19f80da" group-title="Sắp diễn ra" , 25-12-2026 23:00 ⚽ Ayeyawady united vs Shan United (NGƯỜI BẠC)
 https://hls.lauthaitv.cc/live/ayeya-shan-myapro/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5cc55d59-c8d8-461f-bc72-ef61ce6dfd3c" group-title="Sắp diễn ra" , 26-12-2026 01:00 ⚽ Al Shorta vs Al Quwa Al Jawiya (NGƯỜI TRÂU)
