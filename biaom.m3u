@@ -1,18 +1,48 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" group-title="Đang phát" , 01-01-2027 00:00 ⚽ Al Ittihad vs Al Taawoun [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmljNzNrNDAzOXR4aTBxN3B1dThnbjg1eg/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5a1ede96-098b-40db-96d3-c24f5ecbe50b" group-title="Sắp diễn ra" , 01-01-2027 07:00 ⚽ Al Ittihad Club vs Al Taawoun (NGƯỜI KHỈ)
-https://hls.lauthaitv.cc/live/itti-taaw-ksapro/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Đang phát" , 01-01-2027 15:00 ⚽ Western Sydney Wanderers vs Macarthur [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmdqbXVmdXUyMGllNXh4MHY3dnE4Nno0MQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Đang phát" , 01-01-2027 15:00 ⚽ Western Sydney Wanderers vs Macarthur [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmFobmlqbWNmZHJ6cjlkemczMmFxMWxkYQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Đang phát" , 01-01-2027 15:00 ⚽ Western Sydney Wanderers vs Macarthur [LIVE] (ASAHI)
+https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnQybWVoZDNuOXNuZXozdnIyOGEzZG1tZg/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/93bdd5f3-c815-4ee8-83bc-3384b02812c5" group-title="Sắp diễn ra" , 01-01-2027 18:00 ⚽ Auckland FC vs Adelaide United (NGƯỜI BẠC)
 https://hls.lauthaitv.cc/live/auck-adelai-aleague/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/c9f42855-6fcb-4490-bb33-5cad597d55e0" group-title="Sắp diễn ra" , 01-01-2027 18:45 ⚽ Kashima Antlers vs Gamba Osaka (NGƯỜI TRÂU)
 https://hls.lauthaitv.cc/live/kashima-gamba-jpncup/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Đang phát" , 01-01-2027 19:30 ⚽ Millwall FC vs Wolverhampton Wanderers [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnU4ZnA1anhnODhpeDg3ajdreTZqd2ptdg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Đang phát" , 01-01-2027 19:30 ⚽ Millwall FC vs Wolverhampton Wanderers [LIVE] (BIA LẠC ĐÀ)
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmtucjRnbWhkeWFsMXczbzlibHA2bHBrdw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Đang phát" , 01-01-2027 19:30 ⚽ Millwall FC vs Wolverhampton Wanderers [LIVE] (ASAHI)
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om92ZG9zOXVibHp4dmZ6cG4zdDIwbGU4YQ/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618" group-title="Đang phát" , 01-01-2027 19:50 ⚽ Abha vs Al Fateh [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnJqcGp6NGRyazV0cjdoYW5xY2x1bmw0NA/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/6787a688-4e06-4e5a-bea9-bcd89db1bc5d" group-title="Sắp diễn ra" , 01-01-2027 20:00 ⚽ Newcastle Jets Women vs Wellington Phoenix Women (NGƯỜI THỎ)
 https://hls.lauthaitv.cc/live/neww-wellw-ausw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Đang phát" , 01-01-2027 21:00 ⚽ NEOM SC vs Al Ahli [LIVE] (TIGER)
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4Mzg6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnJyYXNwdW1xejB6cmwwcmpoNGM1azN3bw/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/middlesbrough-7" group-title="Đang phát" , 01-01-2027 22:00 ⚽ Middlesbrough FC vs Preston North End [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Ond1ZG9hZ2VzYTV0OTliNHlnd2xjajlnNg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bristol-city-122" group-title="Đang phát" , 01-01-2027 22:00 ⚽ Bristol City vs West Ham United [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4Nzc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om50dDUyOWlnOTBucGU4OHZnOXA3MjZjdQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="Sắp diễn ra" , 01-01-2027 22:00 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN)
 https://hls.lauthaitv.cc/live/west-maca-aleague/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Đang phát" , 01-01-2027 23:30 ⚽ Al Nassr vs Al Hilal [LIVE] (333)
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDQ6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Onc2NHI4d2NyY2g2aWxscmozOGQ0c29lYg/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Đang phát" , 01-01-2027 23:30 ⚽ Al Nassr vs Al Hilal [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmlsbWYzMDBvcDZmeXR6MThueG00cDQwOA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Đang phát" , 01-01-2027 23:30 ⚽ Al Nassr vs Al Hilal [LIVE] (BIA LẠC ĐÀ)
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDQ6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmx5bTJidHNidDd4YjFxdWxldWRiNDViNA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Đang phát" , 02-01-2027 00:30 ⚽ Burnley vs Sheffield United [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmh2bDZnY2U1anRuMXV4ZDJ5Z20xMXNiNA/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/48bbd915-0b12-4bd7-94f2-f5adb894bd0d" group-title="Sắp diễn ra" , 02-01-2027 02:50 ⚽ Abha vs Al Fateh (NGƯỜI CÁO)
 https://hls.lauthaitv.cc/live/abha-fateh-ksapro/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/leeds-united-71" group-title="Đang phát" , 02-01-2027 03:00 ⚽ Leeds United vs Everton [LIVE] (333)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMTg6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmFvbm5jeHJyMmZzejhsZWc0bzZ0aGdsbA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/leeds-united-71" group-title="Đang phát" , 02-01-2027 03:00 ⚽ Leeds United vs Everton [LIVE] (BIA LẠC ĐÀ)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMTg6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmQwZXZqbnVkMDRpaWx5bjhiamVrbGk4eA/index.m3u8
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/leeds-united-71" group-title="Đang phát" , 02-01-2027 03:00 ⚽ Leeds United vs Everton [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMTg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmRldTlrcnBpd2p4NGUwaHRycmhlb3h4aA/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/ff8a627f-06a9-4cbb-bdad-bdd51fb50c3f" group-title="Sắp diễn ra" , 02-01-2027 03:15 ⚽ Muaither SC vs Al Mesaimeer Club (NGƯỜI NẶN)
 https://hls.lauthaitv.cc/live/muai-mesai-qartcup/index.m3u8
 #EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="Sắp diễn ra" , 02-01-2027 04:00 ⚽ NEOM Sports Club vs Al Ahli (NGƯỜI KHỈ)
