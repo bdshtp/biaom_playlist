@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="Sắp diễn ra" , 02-01-2027 18:00 ⚽ Wellington Phoenix vs Newcastle Jets (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/well-new-aleague/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Đang phát" , 02-01-2027 18:30 ⚽ Cagliari vs Genoa [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0NTY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmtxMm04eDE5MDQzbHFkd3MyM3BuaHVmYg/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Đang phát" , 02-01-2027 19:30 ⚽ Brighton & Hove Albion vs Manchester United [LIVE] (NEM NƯỚNG )
@@ -9,16 +7,10 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnNvY2gwbWhkMGI0enc2OXAzcnNrY2w4cA/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Đang phát" , 02-01-2027 19:30 ⚽ Brighton & Hove Albion vs Manchester United [LIVE] (TÔM CHIÊN)
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnJrYTJnenVtMDJhM25iMWdrdTc5ZzM1bw/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/5e20f7d3-02ae-4e0e-9094-48ec6aca046e" group-title="Sắp diễn ra" , 02-01-2027 19:50 ⚽ Sydney FC Women vs Brisbane Roar Women (NGƯỜI THỎ)
-https://hls.lauthaitv.cc/live/sydw-brisw-ausw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Đang phát" , 02-01-2027 20:00 ⚽ Rayo Vallecano vs Atlético Madrid [LIVE] (BIA LẠC ĐÀ)
 https://cdnhls.xbdbotv.live/live/MTk3MzI1NjY6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOndqZjV4dHNkZDdvNnJoMDI5czludmp0dQ/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/230b1c6c-72d6-4a76-81dd-54b9bfc0148e" group-title="Sắp diễn ra" , 02-01-2027 20:00 ⚽ Canberra United Women vs Melbourne City Women (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/canbw-melbw-ausw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Đang phát" , 02-01-2027 21:00 ⚽ Fiorentina vs Lazio [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0NTQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Omkxa2E1enV5YTJndjRoYnZ5YzJ0NTB4bA/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="Sắp diễn ra" , 02-01-2027 21:00 ⚽ Western Sydney Wanderers Women vs Adelaide United Women (NGƯỜI TRÂU)
-https://hls.lauthaitv.cc/live/wsw-adelw-ausw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8" group-title="Đang phát" , 02-01-2027 22:00 ⚽ Liverpool vs Coventry City [LIVE] (NEM NƯỚNG )
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmJudW5sbG50bHBiZmk4ZTRiMjA3cGhpZQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 02-01-2027 22:00 ⚽ Brentford vs Crystal Palace [LIVE] (TÔM CHIÊN)
@@ -29,8 +21,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwMjI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnV
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMjI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnJhcm85ZzJ2MXp3ajFmNXZ1cHdhdjd5cg/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Đang phát" , 02-01-2027 22:00 ⚽ Arsenal vs Ipswich Town [LIVE] (TIGER)
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMjI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnFxaDU2YnZ1NnFlZTlpM3djNmtmc2JtOA/index.m3u8
-#EXTINF:-1 tvg-logo="https://biaomtv.link/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="Sắp diễn ra" , 02-01-2027 22:40 ⚽ Sydney FC vs Brisbane Roar (NGƯỜI THỎ)
-https://hls.lauthaitv.cc/live/syd-bris-aleague/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Đang phát" , 03-01-2027 00:00 ⚽ AS Roma vs Frosinone [LIVE] (333)
 https://cdnhls.xbdbotv.live/live/MTk3MTM0NTA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmNwdXpiOHNuczJma3l0MDQ1NGUxeDMzMw/index.m3u8
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Đang phát" , 03-01-2027 00:00 ⚽ AS Roma vs Frosinone [LIVE] (HÀU NƯỚNG)
